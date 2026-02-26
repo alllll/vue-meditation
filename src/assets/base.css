@@ -1,0 +1,18 @@
+/* color palette from <https://github.com/vuejs/theme> */
+:root {
+  --color-background: #253334;
+  --color-card: #f7f3f0;
+  --color-text: #ffffff;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  margin: 0px;
+  background: var(--color-background);
+  font-family: "Alegreya", serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
