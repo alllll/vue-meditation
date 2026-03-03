@@ -1,6 +1,6 @@
 <script setup lang="ts">
+import { RouterView } from "vue-router";
 import HeaderComponent from "./components/HeaderComponent.vue";
-import HomeView from "./components/HomeView.vue";
 import ProfileAvatar from "./components/ProfileAvatar.vue";
 </script>
 
@@ -10,7 +10,7 @@ import ProfileAvatar from "./components/ProfileAvatar.vue";
     <div class="left-block">
       <ProfileAvatar />
     </div>
-    <div><HomeView /></div>
+    <div><RouterView /></div>
   </main>
 </template>
 

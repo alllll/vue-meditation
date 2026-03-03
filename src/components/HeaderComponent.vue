@@ -1,19 +1,36 @@
 <script setup lang="ts">
-import ChartIcon from "@/icons/ChartIcon.vue";
-import ExitIcon from "@/icons/ExitIcon.vue";
-import PlayIcon from "@/icons/PlayIcon.vue";
 import LogoIcon from "../icons/LogoIcon.vue";
+import ExitNavItem from "./ExitNavItem.vue";
+import MeditationNavItem from "./MeditationNavItem.vue";
+import StatsNavItem from "./StatsNavItem.vue";
 </script>
 
 <template>
   <header class="header-container">
     <LogoIcon />
     <nav class="nav">
-      <div class="nav-item"><PlayIcon />Медитация</div>
+      <MeditationNavItem
+        to="/"
+        active-color="white"
+        default-color="white"
+        :default-opacity="0.5"
+      />
+
       <div class="nav-separator"></div>
-      <div class="nav-item"><ChartIcon />Статистика</div>
+      <StatsNavItem
+        to="/stats"
+        active-color="white"
+        default-color="white"
+        :default-opacity="0.5"
+      />
+
       <div class="nav-separator"></div>
-      <div class="nav-item"><ExitIcon /> Выход</div>
+      <ExitNavItem
+        to="/logout"
+        active-color="white"
+        default-color="white"
+        :default-opacity="0.5"
+      />
     </nav>
   </header>
 </template>
